@@ -1,0 +1,45 @@
+# Spec-Driven Development: Photo Album Organizer
+
+Auto-generated from feature plan. Last updated: 2025-02-20
+
+## Active Technologies
+
+- JavaScript (ES2020+) + Vite (001-photo-album-organizer)
+- Vanilla HTML, CSS, JavaScript; minimal libraries
+- SQLite in browser (sql.js) for metadata
+- IndexedDB for image blob storage
+- Vitest for unit/integration tests
+
+## Project Structure
+
+```text
+index.html, vite.config.js, package.json
+src/
+├── main.js
+├── index.css
+├── lib/db.js          # SQLite (sql.js) metadata
+├── lib/imageStore.js # IndexedDB photo blobs
+├── app.js
+├── views/mainPage.js, views/albumView.js
+└── components/
+tests/unit, tests/integration, tests/e2e
+```
+
+## Commands
+
+- `npm run dev` / `pnpm dev` — Vite dev server
+- `npm run build` / `pnpm build` — Production build
+- `npm run test` / `pnpm test` — Vitest
+- `npm run lint` / `npm run format` — ESLint, Prettier
+
+## Code Style
+
+- Vanilla JS; no UI framework. Use ESLint + Prettier.
+- Prefer clear module boundaries: lib (data), views (pages), components (reusable UI).
+
+## Recent Changes
+
+- 001-photo-album-organizer: Added Vite, vanilla JS, sql.js, IndexedDB, Vitest
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->
